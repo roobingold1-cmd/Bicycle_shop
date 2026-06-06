@@ -23,7 +23,7 @@ SECONDARY_BG = "#6A5ACD"
 ACCENT_BG = "#4B0082"
 DISCOUNT_BG = "#483D8B"
 OUT_OF_STOCK_BG = "#D9D9D9"
-HOVER_BG = "#9370DB"  # Цвет при наведении (светло-фиолетовый)
+HOVER_BG = "#9370DB"  # Цвет при наведении
 FONT_FAMILY = "Arial"
 
 ADMIN_ROLE_ID = 1

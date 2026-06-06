@@ -1,11 +1,8 @@
-"""Окно входа и главное меню."""
-
+#Меню
 from pathlib import Path
 import tkinter as tk
 from tkinter import messagebox
-
 from sqlalchemy import select
-
 from db_connection import get_one, roles, users
 from orders import OrderList
 from products import ACCENT_BG, PRIMARY_BG, SECONDARY_BG, ProductList, fit_photo, load_photo, set_window_icon
